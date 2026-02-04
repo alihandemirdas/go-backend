@@ -1,0 +1,15 @@
+.env
+.env.*
+bin/
+tmp/
+dist/
+coverage/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+.DS_Store
+
